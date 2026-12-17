@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: terratorch
-  version: "1.2.16"
+  version: "1.2.17"
   python_min: '3.12'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/terratorch-${{ version }}.tar.gz
-  sha256: 47921b2256e6e73ccfa0680652a9d461730a78134e00751ff288ff759b487b36
+  sha256: 5391d3a84da722279abf20230c09820226ef9f98e159d9ef57ed4f660cadd1af
 
 build:
   number: 0
